@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somnath Sen | Freelance Web Developer</title>
+    <!-- Fonts: Inter for body, Outfit for headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;800&family=Syne:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- BoxIcons for minimalist icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="loading">
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <span class="loader-logo">SEN<span>.</span></span>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Promo Popup -->
+    <div id="promo-popup" class="promo-overlay">
+        <div class="promo-card">
+            <button class="promo-close" aria-label="Close Popup"><i class='bx bx-x'></i></button>
+            <div class="promo-badge">Limited Time Offer</div>
+            <h2>Get <span>50% OFF</span> Your Dream Project</h2>
+            <p>From modern SaaS websites to highly scalable mobile applications, let's build something extraordinary together.</p>
+            <a href="#contact" class="btn btn-primary promo-btn">Claim Discount Now <i class='bx bx-right-arrow-alt'></i></a>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">SEN<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#work">Work</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class='bx bx-sun' id="theme-icon"></i>
+                </button>
+                <a href="#contact" class="btn btn-primary">Let's Talk</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="hero-bg-blob"></div>
+            <div class="hero-bg-blob blob-2"></div>
+            <div class="hero-content fade-up">
+                <div class="pill-badge">
+                    <span class="pulse-dot"></span>
+                    Available for new projects
+                </div>
+                <h1 class="title visible">
+                    <span class="text-reveal"><span style="transition-delay: 0.1s;">Building</span></span>
+                    <span class="text-reveal"><span style="transition-delay: 0.2s;">digital</span></span>
+                    <span class="text-reveal"><span class="gradient-text"
+                            style="transition-delay: 0.3s;">experiences</span></span>
+                    <span class="text-reveal"><span style="transition-delay: 0.4s;">that</span></span>
+                    <span class="text-reveal"><span style="transition-delay: 0.5s;">scale.</span></span>
+                </h1>
+                <p class="description">I'm a frontend engineer specializing in modern web technologies, beautiful UI
+                    design, and high-performance applications that deliver exceptional user experiences.</p>
+                <div class="hero-actions">
+                    <a href="#work" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <!-- Optional 3d abstract shape or graphic could go here -->
+        </section>
+
+        <!-- Services/Skills Section -->
+        <section id="services" class="services section">
+            <div class="section-header fade-up">
+                <h2>What I Do</h2>
+                <p>Bringing ideas to life with modern web technologies.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card fade-up delay-1">
+                    <div class="icon-box"><i class='bx bx-code-alt'></i></div>
+                    <h3>Frontend Development</h3>
+                    <p>Clean, semantic HTML, modern styling with CSS/Tailwind, and interactive UIs using React or
+                        Vanilla JS.</p>
+                </div>
+                <div class="service-card fade-up delay-2">
+                    <div class="icon-box"><i class='bx bx-layer'></i></div>
+                    <h3>UI/UX Design</h3>
+                    <p>Designing intuitive and beautiful interfaces focused on user experience and conversion.</p>
+                </div>
+                <div class="service-card fade-up delay-3">
+                    <div class="icon-box"><i class='bx bx-rocket'></i></div>
+                    <h3>Performance Opt</h3>
+                    <p>Ensuring lightning-fast load times, SEO best practices, and fully responsive layouts across all
+                        devices.</p>
+                </div>
+                <div class="service-card fade-up delay-4">
+                    <div class="icon-box"><i class='bx bx-data'></i></div>
+                    <h3>Backend Development</h3>
+                    <p>Building secure, scalable APIs and robust server-side architectures using Node.js, Laravel, or Python.</p>
+                </div>
+                <div class="service-card fade-up delay-5">
+                    <div class="icon-box"><i class='bx bx-brain'></i></div>
+                    <h3>Production Level Code</h3>
+                    <p>Writing clean, maintainable, and efficient code that can be deployed to production environments.</p>
+                </div>
+                <div class="service-card fade-up delay-6">
+                    <div class="icon-box"><i class='bx bx-store'></i></div>
+                    <h3>Payment Gateway Integration</h3>
+                    <p>Integrating secure payment gateways into your website or application to enable seamless online transactions.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work/Projects Section -->
+        <section id="work" class="work section">
+            <div class="section-header fade-up">
+                <h2>Selected Work</h2>
+                <p>Recent projects I've built tailored for speed and scale.</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card fade-up">
+                    <div class="project-image" style="position: relative; overflow: hidden;">
+                        <img src="assets/student-dashboard.jpeg" alt="Student Management System Dashboard"
+                            style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">SaaS Platform</span>
+                        <h3>Student Management System</h3>
+                        <p>A high-performance analytics dashboard designed for modern SaaS businesses, featuring
+                            real-time data visualization.</p>
+                        <a href="https://edflow-app.onrender.com/" target="_blank" rel="noopener noreferrer"
+                            class="project-link">View
+                            Case Study <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card fade-up delay-1">
+                    <div class="project-image" style="position: relative; overflow: hidden;">
+                        <img src="assets/house_price.png" alt="House Price Prediction Dashboard"
+                            style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">Data Science Project</span>
+                        <h3>House Price Prediction</h3>
+                        <p>Predicting house prices using machine learning algorithms.</p>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="project-link">View Case Study <i
+                                class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </article>
+
+                <!-- Project 3: Coming Soon -->
+                <article class="project-card fade-up delay-2 coming-soon-card" data-type-text="Educational website we are working on...">
+                    <div class="project-image" style="background: rgba(255,255,255,0.02); border: 2px dashed rgba(255,42,64,0.3); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; height: 100%;">
+                        <span style="font-size: 1.5rem; color: var(--text-secondary); font-weight: 500; letter-spacing: 2px;">Coming Soon..</span>
+                        
+                        <!-- The popup typing overlay -->
+                        <div class="coming-soon-popup">
+                            <span class="typing-text"></span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">In Development</span>
+                        <h3>Educational Website</h3>
+                        <p>A next-generation interactive learning platform currently in stealth mode.</p>
+                        <span class="project-link" style="color: var(--text-secondary); cursor: not-allowed;"><i class='bx bx-lock-alt'></i> Work in progress</span>
+                    </div>
+                </article>
+
+                <!-- Project 4: Coming Soon -->
+                <article class="project-card fade-up delay-3 coming-soon-card" data-type-text="A gamified coding practice platform in development...">
+                    <div class="project-image" style="background: rgba(255,255,255,0.02); border: 2px dashed rgba(255,42,64,0.3); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; height: 100%;">
+                        <span style="font-size: 1.5rem; color: var(--text-secondary); font-weight: 500; letter-spacing: 2px;">Coming Soon..</span>
+                        
+                        <!-- The popup typing overlay -->
+                        <div class="coming-soon-popup">
+                            <span class="typing-text"></span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">In Development</span>
+                        <h3>Coding Practice Platform</h3>
+                        <p>An interactive, algorithm-focused environment to master data structures.</p>
+                        <span class="project-link" style="color: var(--text-secondary); cursor: not-allowed;"><i class='bx bx-lock-alt'></i> Work in progress</span>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq section">
+            <div class="section-header fade-up">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about my process and how we can work together.</p>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item fade-up">
+                    <button class="faq-question">
+                        <span>What is your typical process for a new project?</span>
+                        <i class='bx bx-chevron-down'></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>I start with a discovery phase to understand your business goals, target audience, and functional requirements. Then, I provide a detailed architecture plan and design mockups. Once approved, I build, test, and finally deploy your highly optimized application.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-up delay-1">
+                    <button class="faq-question">
+                        <span>Do you provide ongoing support and maintenance?</span>
+                        <i class='bx bx-chevron-down'></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! I offer flexible retainer packages or hourly arrangements to ensure your application stays perfectly updated, perfectly secure, and continues to scale as your business grows.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-up delay-2">
+                    <button class="faq-question">
+                        <span>How long does it take to build a full website?</span>
+                        <i class='bx bx-chevron-down'></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A standard high-performance landing page or portfolio takes 1-2 weeks. More complex SaaS dashboards or e-commerce platforms with custom payment gateway integrations can take anywhere from 4-8 weeks depending on the precise project scope.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-up delay-3">
+                    <button class="faq-question">
+                        <span>What technologies do you specialize in?</span>
+                        <i class='bx bx-chevron-down'></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>My core stack includes React, Next.js, and Vanilla JS for fast frontend experiences, and Node.js or Laravel for robust backend scalable architectures. I also leverage Tailwind CSS for rapid UI development and rely on platforms like AWS or Vercel for incredibly reliable hosting.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="contact-box fade-up">
+                <h2>Ready to start your next project?</h2>
+                <p>I'm currently available for freelance work. Let's build something amazing together.</p>
+                <a href="mailto:sen126265@gmail.com" class="btn btn-primary contact-btn">
+                    <i class='bx bx-envelope'></i> Say Hello
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <!-- SVG Water Flow Animation -->
+        <div class="ocean">
+            <div class="wave"></div>
+            <div class="wave"></div>
+        </div>
+
+        <div class="footer-content fade-up">
+            <div class="footer-logo">SEN<span>.</span></div>
+            <div class="social-links">
+                <a href="https://www.instagram.com/thesomishere/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                <a href="https://github.com/somnath-sen/" target="_blank" rel="noopener noreferrer" aria-label="Github"><i class='bx bxl-github'></i></a>
+                <a href="https://www.linkedin.com/in/thesomishere/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Somnath Sen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919933750793" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
+        aria-label="Chat with me on WhatsApp">
+        <i class='bx bxl-whatsapp'></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
